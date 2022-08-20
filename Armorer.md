@@ -1,22 +1,24 @@
 Under construction.
 
 <details open>
-<summary><b>Card 3:</b> additional effect</summary>
+<summary>
 
-+ Additional Effect: 
-  + Damage you take exceeding **60** is reduced by **20%**. Damage exceeding **300** is not reduced.
-</details>
+### Changes:
 
-<details open>
-<summary><b>Card 5:</b> additional effect</summary>
+</summary>
 
-+ Additional Effect: 
-  + Damage you take exceeding **120** is reduced by an additional **30%**. Damage exceeding **300** is not reduced.
-</details>
++ **Card 3:**
 
-<details open>
-<summary><b>Card 9:</b> updated text</summary>
+  + Additional Effect: 
+    + Damage you take exceeding **60** is reduced by **20%**. Damage exceeding **300** is not reduced.
 
-+ Additional Effect: 
-  + Damage you take exceeding **180** is reduced by an additional **35%**. Damage exceeding **300** is not reduced.
++ **Card 5:**
+
+  + Additional Effect: 
+    + Damage you take exceeding **120** is reduced by an additional **30%**. Damage exceeding **300** is not reduced.
+
++ **Card 9:**
+
+  + Additional Effect: 
+    + Damage you take exceeding **180** is reduced by an additional **35%**. Damage exceeding **300** is not reduced.
 </details>
