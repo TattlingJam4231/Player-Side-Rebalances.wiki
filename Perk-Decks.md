@@ -5,3 +5,29 @@ Under construction.
 [Muscle](https://github.com/TattlingJam4231/Player-Side-Rebalances/wiki/Muscle)
 
 [Armorer](https://github.com/TattlingJam4231/Player-Side-Rebalances/wiki/Armorer)
+
+[Hitman](https://github.com/TattlingJam4231/Player-Side-Rebalances/wiki/Hitman)
+
+[Crook](https://github.com/TattlingJam4231/Player-Side-Rebalances/wiki/Crook)
+
+[Burglar](https://github.com/TattlingJam4231/Player-Side-Rebalances/wiki/Burglar)
+
+[Gambler](https://github.com/TattlingJam4231/Player-Side-Rebalances/wiki/Gambler)
+
+[Ex‐President](https://github.com/TattlingJam4231/Player-Side-Rebalances/wiki/Ex‐President)
+
+[Maniac](https://github.com/TattlingJam4231/Player-Side-Rebalances/wiki/Maniac)
+
+[Anarchist](https://github.com/TattlingJam4231/Player-Side-Rebalances/wiki/Anarchist)
+
+[Biker](https://github.com/TattlingJam4231/Player-Side-Rebalances/wiki/Biker)
+
+[Kingpin](https://github.com/TattlingJam4231/Player-Side-Rebalances/wiki/Kingpin)
+
+[Sicario](https://github.com/TattlingJam4231/Player-Side-Rebalances/wiki/Sicario)
+
+[Stoic](https://github.com/TattlingJam4231/Player-Side-Rebalances/wiki/Stoic)
+
+[Tag Team](https://github.com/TattlingJam4231/Player-Side-Rebalances/wiki/Tag-Team)
+
+[Hacker](https://github.com/TattlingJam4231/Player-Side-Rebalances/wiki/Hacker)
