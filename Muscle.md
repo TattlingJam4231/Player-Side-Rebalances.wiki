@@ -5,7 +5,7 @@ Under construction.
 <summary><b>Card 3:</b> tweaked effect, additional effect</summary>
 
 + Tweaked Effect: 
-  + You are ~~**15%**~~ **5%** more likely to be targeted by enemies.
+  + You are ~~**15%**~~ **35%** more likely to be targeted by enemies.
 
 + Additional Effect: 
   + When you are within **10** meters of a crew member, you receive a **35%** damage reduction that lasts **7** seconds.
