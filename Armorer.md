@@ -6,6 +6,7 @@ Under construction.
 + Additional Effect: 
   + Damage you take exceeding **60** is reduced by **20%**. Damage exceeding **300** is not reduced.
 </details>
+
 <details open>
 <summary><b>Card 5:</b> additional effect</summary>
 
