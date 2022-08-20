@@ -3,9 +3,9 @@
 </h1>
 <details>
 <summary>
-<h1 id="Perk Decks">
+<h2 id="Perk Decks">
     <a href="https://github.com/TattlingJam4231/Player-Side-Rebalances/wiki/Perk-Decks">Perk Decks</a>
-</h1>
+</h2>
 </summary>
 
 * [Crew Chief](https://github.com/TattlingJam4231/Player-Side-Rebalances/wiki/Crew-Chief)  
