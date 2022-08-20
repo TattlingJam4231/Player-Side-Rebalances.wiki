@@ -7,7 +7,7 @@ Under construction.
 
 </summary>
 
-+ **Card Card 3:**
++ **Card 3:**
 
   + Value Tweak: 
     + Your chance to dodge is increased by ~~**5%**~~ **10%** for ballistic vests.
