@@ -1,5 +1,5 @@
 <h1 id="Home">
-    <a href="https://github.com/TattlingJam4231/Player-Side-Rebalances/wiki">Home</a>
+    <a href="https://github.com/TattlingJam4231/Player-Side-Rebalances/wiki/Player-Side-Rebalances">Player-Side-Rebalances</a>
 </h1>
 <details>
 <summary>
