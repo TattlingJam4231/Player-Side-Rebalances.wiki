@@ -9,7 +9,7 @@ Under construction.
 
 + **Card Card 3:**
 
-  + Tweaked Effect: 
+  + Value Tweak: 
     + You are ~~**15%**~~ **35%** more likely to be targeted by enemies.
 
   + Additional Effect: 
