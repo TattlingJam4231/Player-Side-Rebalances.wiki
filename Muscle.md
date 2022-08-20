@@ -1,7 +1,7 @@
 Under construction.
 
 **Card 1:** unchanged
-<details>
+<details open>
 <summary><b>Card 3:</b> tweaked effect, additional effect</summary>
 
 + Tweaked Effect: 
@@ -14,7 +14,7 @@ Under construction.
 **Card 5:** unchanged
 
 **Card 7:** unchanged
-<details>
+<details open>
 <summary><b>Card 9:</b> updated text</summary>
 
 + Updated Text: 
