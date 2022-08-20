@@ -14,6 +14,8 @@ Under construction.
 
 [Gambler](https://github.com/TattlingJam4231/Player-Side-Rebalances/wiki/Gambler)
 
+[Yakuza](https://github.com/TattlingJam4231/Player-Side-Rebalances/wiki/Yakuza)
+
 [Ex‐President](https://github.com/TattlingJam4231/Player-Side-Rebalances/wiki/Ex‐President)
 
 [Maniac](https://github.com/TattlingJam4231/Player-Side-Rebalances/wiki/Maniac)
