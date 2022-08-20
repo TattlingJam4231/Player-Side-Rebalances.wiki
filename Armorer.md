@@ -1,6 +1,5 @@
 Under construction.
 
-**Card 1:** unchanged
 <details open>
 <summary><b>Card 3:</b> additional effect</summary>
 
@@ -14,7 +13,6 @@ Under construction.
   + Damage you take exceeding **120** is reduced by an additional **30%**. Damage exceeding **300** is not reduced.
 </details>
 
-**Card 7:** unchanged
 <details open>
 <summary><b>Card 9:</b> updated text</summary>
 
