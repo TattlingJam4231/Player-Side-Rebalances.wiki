@@ -1,6 +1,5 @@
 Under construction.
 
-**Card 1:** unchanged
 <details open>
 <summary><b>Card 3:</b> tweaked effect, additional effect</summary>
 
@@ -11,9 +10,6 @@ Under construction.
   + When you are within **10** meters of a crew member, you receive a **35%** damage reduction that lasts **7** seconds.
 </details>
 
-**Card 5:** unchanged
-
-**Card 7:** unchanged
 <details open>
 <summary><b>Card 9:</b> updated text</summary>
 
