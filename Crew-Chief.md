@@ -7,7 +7,7 @@ Under construction.
 **Card 5:** unchanged
 
 **Card 7:** unchanged
-<details>
+<details open>
 <summary><b>Card 9:</b> additional effect</summary>
 
 + Additional Effect: 
