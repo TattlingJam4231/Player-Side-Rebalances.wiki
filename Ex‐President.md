@@ -30,5 +30,5 @@ Under construction.
 
   + Value Tweak: 
     + Your chance to dodge is increased by ~~**15%**~~ **25%**.
-    + The listed value of **10%** in-game is incorrect, it actually grants **15%** in the vanilla game.
+    + the value of **10%** in the vanilla description is incorrect, the value is actually **15%**
 </details>
