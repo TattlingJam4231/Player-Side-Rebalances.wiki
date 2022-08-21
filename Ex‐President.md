@@ -14,13 +14,13 @@ Under construction.
 
   + Value Tweaks: 
     + Stored health values:
-      + Two-piece Suit: ~~**210**~~ **_225_**
-      + Lightweight Ballistic Vest: ~~**202.5**~~ **_210_**
-      + Ballistic Vest: ~~**187.5**~~ **_202.5_**
-      + Heavy Ballistic Vest: ~~**180**~~ **_187.5_**
-      + Flak Jacket: ~~**157.5**~~ **_180_**
-      + Combined Tactical Vest: ~~**142.5**~~ **_157.5_**
-      + Improved Combined Tactical Vest: ~~**60**~~ **_142.5_**
+      + Two-piece Suit: ~~**210**~~ **225**
+      + Lightweight Ballistic Vest: ~~**202.5**~~ **210**
+      + Ballistic Vest: ~~**187.5**~~ **202.5**
+      + Heavy Ballistic Vest: ~~**180**~~ **187.5**
+      + Flak Jacket: ~~**157.5**~~ **180**
+      + Combined Tactical Vest: ~~**142.5**~~ **157.5**
+      + Improved Combined Tactical Vest: ~~**60**~~ **142.5**
 
   + Tweaked Effect: 
     + While your armor is at **0**, gaining armor will deplete stored health up to your missing health. This heals you for an equivalent amount.
@@ -29,6 +29,6 @@ Under construction.
 + **Card 5:**
 
   + Value Tweak: 
-    + Your chance to dodge is increased by ~~**15%**~~ **_25%_**.
+    + Your chance to dodge is increased by ~~**15%**~~ **25%**.
     + The listed value of **10%** in-game is incorrect, it actually grants **15%** in the vanilla game.
 </details>
