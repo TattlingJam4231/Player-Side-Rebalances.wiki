@@ -12,7 +12,7 @@ Under construction.
   + Updated Text: 
     + ~~While your armor is up~~ _While your armor is above **0**_, you will store **4** health for every **1** enemy you or your crew kills.
 
-  + Tweaked Effect:  
+  + Value Tweaks: 
     + Stored health values:
       + Two-piece Suit: ~~**210**~~ **_225_**
       + Lightweight Ballistic Vest: ~~**202.5**~~ **_210_**
