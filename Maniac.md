@@ -18,7 +18,7 @@ Now:
     You gain 1 damage absorption for every 30 stacks of Hysteria. Taking damage reduces Hysteria Stacks by 7%. This can only occur once every ##0.5## seconds.
     Hysteria Stacks decays 50% every ##3## seconds if you haven't dealt damage for 6 seconds.
     
-    NOTE: Damage from dots and sentry guns does not prevent decay.
+    NOTE: Damage from DOTs and Sentry Guns grants Hysteria Stacks but does not prevent decay.
 
 #### Card 3
 Before:
