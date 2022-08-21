@@ -1,5 +1,3 @@
-Under construction.
-
 <details open>
 <summary>
 
