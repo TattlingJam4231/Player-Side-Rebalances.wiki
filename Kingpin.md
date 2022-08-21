@@ -18,5 +18,5 @@ Under construction.
   + Value Tweak:
     + For every ~~**50**~~ **5** points of health gained during the Injector effect while at maximum health, the recharge time of the injector is reduced 
       by **1** second.
-    + the value of **5** in the vanilla description is incorrect, the value is actually 50
+    + the value of **5** in the vanilla description is incorrect, the value is actually **50**
 </details>
