@@ -12,11 +12,11 @@ Before:
 
 Now:
     
-    100% of damage you deal is converted into hysteria stacks, up to 240 every 3 seconds. Max amount of stacks is 600.
+    100% of damage you deal is converted into hysteria stacks, up to 180 every 3 seconds. Max amount of stacks is 600.
     
     Hysteria Stacks:
-    You gain 1 damage absorption for every 30 stacks of Hysteria. Taking damage reduces Hysteria Stacks by 80, up to 240 every 3 seconds.
-    Hysteria Stacks decays 60% + 90 every 3 seconds if you haven't dealt damage for 6 seconds.
+    You gain 1 damage absorption for every 30 stacks of Hysteria. Taking damage reduces Hysteria Stacks by 7%. This can only occur once every ##0.5## seconds.
+    Hysteria Stacks decays 50% every ##3## seconds if you haven't dealt damage for 6 seconds.
     
     NOTE: Damage from dots and sentry guns does not prevent decay.
 
@@ -29,7 +29,7 @@ Before:
 
 Now:
 
-    While you have Hysteria Stacks, damage is reduced by 25% after absorption.
+    Damage absorption from Hysteria Stacks on you is increased by 50%.
     
     Members of your crew gain the damage absorption effect of your Hysteria Stacks.
     
@@ -42,7 +42,9 @@ Before:
 
 Now:
 
-    Reduce the amount of Hysteria Stacks lost when taking damage to 60.
+    While you have 300 or more Hysteria Stacks, you interact ##33%## faster.
+
+    Reduce the amount of Hysteria Stacks lost when taking damage to 5%.
 
 #### Card 7
 Before:
@@ -64,6 +66,6 @@ Before:
 
 Now:
 
-    Damage absorption from Hysteria Stacks on you is increased by 50%.
+    While you have ##450## or more Hysteria Stacks, damage you take is reduced by ##25%## before absorption.
     
     Deck Completion Bonus: Your chance of getting a higher quality item during a PAYDAY is increased by 10%.
