@@ -8,7 +8,7 @@
 + **Card 1:**
 
   + Updated Text:
-    +  removed text explaining throwable replacements
+    + removed text explaining throwable replacements
 
 + **Card 9:**
 
