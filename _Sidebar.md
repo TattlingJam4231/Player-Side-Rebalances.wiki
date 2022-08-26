@@ -3,6 +3,19 @@
 </h1>
 <details open>
 <summary>
+<h2 id="Skill Trees">
+    <a href="https://github.com/TattlingJam4231/Player-Side-Rebalances/wiki/Skill-Trees">Skill Trees</a>
+</h2>
+</summary>
+
+* [Mastermind](https://github.com/TattlingJam4231/Player-Side-Rebalances/wiki/Mastermind)
+* [Enforcer](https://github.com/TattlingJam4231/Player-Side-Rebalances/wiki/Enforcer)
+* [Technician](https://github.com/TattlingJam4231/Player-Side-Rebalances/wiki/Technician)
+* [Ghost](https://github.com/TattlingJam4231/Player-Side-Rebalances/wiki/Ghost)
+* [Fugitive](https://github.com/TattlingJam4231/Player-Side-Rebalances/wiki/Fugitive)
+</details>
+<details open>
+<summary>
 <h2 id="Perk Decks">
     <a href="https://github.com/TattlingJam4231/Player-Side-Rebalances/wiki/Perk-Decks">Perk Decks</a>
 </h2>
