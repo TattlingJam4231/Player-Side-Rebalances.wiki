@@ -35,10 +35,12 @@
 </summary>
 
 + **Marksman:**
+  + works with burst fire as well as single fire
   + Aced: 
     + no longer incorrectly applies to every weapon category
 
 + **Ammo Efficiency:**
+  + works with burst fire as well as single fire
   + Basic: 
     + headshot requirement reduced to **2** from **3**
     + duration decreased to **2** seconds from **6**
@@ -50,6 +52,8 @@
 + **Aggressive Reload:**
   + Basic: 
     + reload speed increased to **35%** from **15%**
+  + Aced: 
+    + works with burst fire as well as single fire
 
 + **Graze:**
   + damage is capped now capped by enemy's max health instead of current health
