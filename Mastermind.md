@@ -7,7 +7,7 @@
 
 + **Combat Medic:**
   + Basic: 
-    + Now gives **15%** of max health instead of **30%** of revive health
+    + now gives **15%** of max health instead of **30%** of revive health
   + Aced: 
     + duration increased to **7** seconds from **5**
 
